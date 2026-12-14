@@ -1,0 +1,51 @@
+name: Step 2 - topic test
+
+on:
+  workflow_dispatch:
+    inputs:
+      mark_used:
+        description: "Save the topic to the ledger (it will never be picked again)"
+        type: boolean
+        default: false
+      refill:
+        description: "Ask Gemini for new topics if the bank is low"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Pick today's topic and send it to Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m sabak.pick --telegram --mark-used ${{ inputs.mark_used }} ${{ inputs.refill && '--refill' || '' }}
+      - name: Check Gemini key works
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -c "from sabak.gemini import pick_model; print('Gemini OK, model:', pick_model())"
+      - name: Check Pixabay key works
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          python - <<'EOF'
+          import os, requests
+          r = requests.get("https://pixabay.com/api/videos/", params={"key": os.environ["PIXABAY_API_KEY"], "q": "rainbow", "per_page": 3}, timeout=30)
+          r.raise_for_status(); print("Pixabay OK, videos found:", r.json().get("totalHits"))
+          EOF
+      - name: Save ledger / bank changes
+        run: |
+          git config user.name "sabak-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "Update topic ledger" && git push)
