@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "sci-001",
+  "category": "science",
+  "title": "Rainbow kaise banta hai?",
+  "key": "rainbow formation"
+ },
+ {
+  "id": "sci-002",
+  "category": "science",
+  "title": "Aasmaan neela kyun hota hai?",
+  "key": "sky blue color"
+ },
+ {
+  "id": "sci-003",
+  "category": "science",
+  "title": "Samundar ka paani khaara kyun hota hai?",
+  "key": "sea water salty"
+ },
+ {
+  "id": "sci-004",
+  "category": "science",
+  "title": "Barf paani pe kyun tairti hai?",
+  "key": "ice floats on water"
+ },
+ {
+  "id": "sci-005",
+  "category": "science",
+  "title": "Magnet kaise kaam karta hai?",
+  "key": "magnet magnetism"
+ },
+ {
+  "id": "sci-006",
+  "category": "science",
+  "title": "Bijli pehle dikhti hai, baadal ki awaaz baad mein kyun?",
+  "key": "lightning before thunder"
+ },
+ {
+  "id": "sci-007",
+  "category": "science",
+  "title": "Sabun gandagi kaise saaf karta hai?",
+  "key": "soap cleaning"
+ },
+ {
+  "id": "sci-008",
+  "category": "science",
+  "title": "Pyaaz kaatne pe aansu kyun aate hain?",
+  "key": "onion tears"
+ },
+ {
+  "id": "sci-009",
+  "category": "science",
+  "title": "Fridge cheezein thandi kaise karta hai?",
+  "key": "refrigerator cooling"
+ },
+ {
+  "id": "sci-010",
+  "category": "science",
+  "title": "Metal chhoone pe zyada thanda kyun lagta hai?",
+  "key": "metal feels cold"
+ },
+ {
+  "id": "sci-011",
+  "category": "science",
+  "title": "Sheesha (mirror) ulti image kyun dikhata hai?",
+  "key": "mirror reflection"
+ },
+ {
+  "id": "sci-012",
+  "category": "science",
+  "title": "Patte hare kyun hote hain?",
+  "key": "leaves green chlorophyll"
+ },
+ {
+  "id": "sci-013",
+  "category": "science",
+  "title": "Baadal kaise bante hain?",
+  "key": "cloud formation"
+ },
+ {
+  "id": "sci-014",
+  "category": "science",
+  "title": "Bulbule hamesha gol kyun hote hain?",
+  "key": "bubbles round"
+ },
+ {
+  "id": "sci-015",
+  "category": "science",
+  "title": "Echo (goonj) kaise banti hai?",
+  "key": "echo sound reflection"
+ },
+ {
+  "id": "sci-016",
+  "category": "science",
+  "title": "Sunset ke time aasmaan laal kyun hota hai?",
+  "key": "sunset red sky"
+ },
+ {
+  "id": "sci-017",
+  "category": "science",
+  "title": "Kabhi kabhi current ka halka jhatka kyun lagta hai?",
+  "key": "static electricity"
+ },
+ {
+  "id": "sci-018",
+  "category": "science",
+  "title": "Pressure cooker khaana jaldi kaise pakata hai?",
+  "key": "pressure cooker"
+ },
+ {
+  "id": "sci-019",
+  "category": "science",
+  "title": "Lohe ki bhaari naav doobti kyun nahi?",
+  "key": "boat floats buoyancy"
+ },
+ {
+  "id": "sci-020",
+  "category": "science",
+  "title": "Thermometer temperature kaise naapta hai?",
+  "key": "thermometer"
+ },
+ {
+  "id": "sci-021",
+  "category": "science",
+  "title": "Popcorn phoot kyun jaata hai?",
+  "key": "popcorn popping"
+ },
+ {
+  "id": "sci-022",
+  "category": "science",
+  "title": "Loha jang (rust) kyun pakadta hai?",
+  "key": "rusting iron"
+ },
+ {
+  "id": "sci-023",
+  "category": "science",
+  "title": "Hot air balloon upar kaise udta hai?",
+  "key": "hot air rises balloon"
+ },
+ {
+  "id": "sci-024",
+  "category": "science",
+  "title": "Namak se barf jaldi kyun pighalti hai?",
+  "key": "salt melts ice"
+ },
+ {
+  "id": "sci-025",
+  "category": "science",
+  "title": "Awaaz deewar ke paar kaise sunai deti hai?",
+  "key": "sound travels through solids"
+ },
+ {
+  "id": "sci-026",
+  "category": "science",
+  "title": "Pahadon pe paani kam temperature pe kyun ubalta hai?",
+  "key": "boiling point altitude"
+ },
+ {
+  "id": "sci-027",
+  "category": "science",
+  "title": "Subah ghaas pe os (dew) kahan se aati hai?",
+  "key": "dew formation"
+ },
+ {
+  "id": "sci-028",
+  "category": "science",
+  "title": "Aag ko jalne ke liye oxygen kyun chahiye?",
+  "key": "fire needs oxygen"
+ },
+ {
+  "id": "sci-029",
+  "category": "science",
+  "title": "Glow stick andhere mein kaise chamakti hai?",
+  "key": "glow stick chemiluminescence"
+ },
+ {
+  "id": "sci-030",
+  "category": "science",
+  "title": "Paani mein chammach tedhi kyun dikhti hai?",
+  "key": "refraction spoon in water"
+ },
+ {
+  "id": "mon-001",
+  "category": "money",
+  "title": "Paise ki kahani: barter se UPI tak",
+  "key": "history of money"
+ },
+ {
+  "id": "mon-002",
+  "category": "money",
+  "title": "Mehngai (inflation) kya hoti hai?",
+  "key": "inflation"
+ },
+ {
+  "id": "mon-003",
+  "category": "money",
+  "title": "Bank paise kaise kamate hain?",
+  "key": "how banks earn"
+ },
+ {
+  "id": "mon-004",
+  "category": "money",
+  "title": "Compound interest ka jaadu kya hai?",
+  "key": "compound interest"
+ },
+ {
+  "id": "mon-005",
+  "category": "money",
+  "title": "UPI se paisa ek second mein kaise pahunchta hai?",
+  "key": "upi payment working"
+ },
+ {
+  "id": "mon-006",
+  "category": "money",
+  "title": "Sarkar unlimited note kyun nahi chhaap sakti?",
+  "key": "printing unlimited money"
+ },
+ {
+  "id": "mon-007",
+  "category": "money",
+  "title": "Credit score kya hota hai?",
+  "key": "credit score"
+ },
+ {
+  "id": "mon-008",
+  "category": "money",
+  "title": "GST kya hai, simple bhasha mein",
+  "key": "gst basics"
+ },
+ {
+  "id": "mon-009",
+  "category": "money",
+  "title": "Share (stock) kya hota hai?",
+  "key": "stock share"
+ },
+ {
+  "id": "mon-010",
+  "category": "money",
+  "title": "Mutual fund kya hota hai?",
+  "key": "mutual fund"
+ },
+ {
+  "id": "mon-011",
+  "category": "money",
+  "title": "EMI kaise calculate hoti hai?",
+  "key": "emi loan instalment"
+ },
+ {
+  "id": "mon-012",
+  "category": "money",
+  "title": "ATM se paisa kaise nikalta hai?",
+  "key": "atm working"
+ },
+ {
+  "id": "mon-013",
+  "category": "money",
+  "title": "RBI kya kaam karta hai?",
+  "key": "rbi role"
+ },
+ {
+  "id": "mon-014",
+  "category": "money",
+  "title": "SIP kya hai aur kaise kaam karta hai?",
+  "key": "sip investment"
+ },
+ {
+  "id": "mon-015",
+  "category": "money",
+  "title": "Rupee aur dollar ka rate kaise tay hota hai?",
+  "key": "exchange rate rupee dollar"
+ },
+ {
+  "id": "mon-016",
+  "category": "money",
+  "title": "Insurance kaise kaam karta hai?",
+  "key": "insurance"
+ },
+ {
+  "id": "mon-017",
+  "category": "money",
+  "title": "Sona (gold) itna keemti kyun hai?",
+  "key": "gold value"
+ },
+ {
+  "id": "mon-018",
+  "category": "money",
+  "title": "Fixed deposit (FD) kya hota hai?",
+  "key": "fixed deposit"
+ },
+ {
+  "id": "mon-019",
+  "category": "money",
+  "title": "Credit card kaise kaam karta hai?",
+  "key": "credit card"
+ },
+ {
+  "id": "mon-020",
+  "category": "money",
+  "title": "Cheque kaise kaam karta hai?",
+  "key": "cheque"
+ },
+ {
+  "id": "mon-021",
+  "category": "money",
+  "title": "Daam 99 pe kyun khatam hote hain?",
+  "key": "price ending 99"
+ },
+ {
+  "id": "mon-022",
+  "category": "money",
+  "title": "Cryptocurrency kya hai, simple mein",
+  "key": "cryptocurrency basics"
+ },
+ {
+  "id": "mon-023",
+  "category": "money",
+  "title": "₹ ka symbol kaise bana?",
+  "key": "rupee symbol origin"
+ },
+ {
+  "id": "mon-024",
+  "category": "money",
+  "title": "Emergency fund kya hota hai aur kyun zaroori hai?",
+  "key": "emergency fund"
+ },
+ {
+  "id": "mon-025",
+  "category": "money",
+  "title": "Dividend kya hota hai?",
+  "key": "dividend"
+ },
+ {
+  "id": "mon-026",
+  "category": "money",
+  "title": "Rule of 72: paisa double kab hoga?",
+  "key": "rule of 72"
+ },
+ {
+  "id": "mon-027",
+  "category": "money",
+  "title": "Needs vs wants: paise bachane ka pehla rule",
+  "key": "needs vs wants"
+ },
+ {
+  "id": "mon-028",
+  "category": "money",
+  "title": "Nakli note kaise pehchane jaate hain?",
+  "key": "counterfeit note security features"
+ },
+ {
+  "id": "mon-029",
+  "category": "money",
+  "title": "Loan mein collateral kya hota hai?",
+  "key": "loan collateral"
+ },
+ {
+  "id": "mon-030",
+  "category": "money",
+  "title": "Shopping mall mein 'Buy 1 Get 1' ka trick",
+  "key": "buy one get one pricing"
+ },
+ {
+  "id": "his-001",
+  "category": "history",
+  "title": "Zero (shunya) ki khoj kaise hui?",
+  "key": "invention of zero"
+ },
+ {
+  "id": "his-002",
+  "category": "history",
+  "title": "Chess ka janam Bharat mein kaise hua?",
+  "key": "chess origin chaturanga"
+ },
+ {
+  "id": "his-003",
+  "category": "history",
+  "title": "Taj Mahal kaise bana?",
+  "key": "taj mahal construction"
+ },
+ {
+  "id": "his-004",
+  "category": "history",
+  "title": "Pyramids kaise banaye gaye?",
+  "key": "pyramids construction"
+ },
+ {
+  "id": "his-005",
+  "category": "history",
+  "title": "Printing press ne duniya kaise badli?",
+  "key": "printing press"
+ },
+ {
+  "id": "his-006",
+  "category": "history",
+  "title": "Sindhu ghaati ke shehron ka drainage system",
+  "key": "indus valley drainage"
+ },
+ {
+  "id": "his-007",
+  "category": "history",
+  "title": "Nalanda University ki kahani",
+  "key": "nalanda university"
+ },
+ {
+  "id": "his-008",
+  "category": "history",
+  "title": "Hafte mein 7 din hi kyun hote hain?",
+  "key": "seven day week"
+ },
+ {
+  "id": "his-009",
+  "category": "history",
+  "title": "Din mein 24 ghante kyun hote hain?",
+  "key": "24 hours day"
+ },
+ {
+  "id": "his-010",
+  "category": "history",
+  "title": "Bharat ki pehli train kab chali?",
+  "key": "first train india 1853"
+ },
+ {
+  "id": "his-011",
+  "category": "history",
+  "title": "PIN code kab aur kyun shuru hua?",
+  "key": "pin code system india"
+ },
+ {
+  "id": "his-012",
+  "category": "history",
+  "title": "Delhi ka Iron Pillar jang kyun nahi pakadta?",
+  "key": "iron pillar rust free"
+ },
+ {
+  "id": "his-013",
+  "category": "history",
+  "title": "Olympics ki shuruaat kaise hui?",
+  "key": "olympics origin"
+ },
+ {
+  "id": "his-014",
+  "category": "history",
+  "title": "Alexandria ki mashhoor library ki kahani",
+  "key": "library of alexandria"
+ },
+ {
+  "id": "his-015",
+  "category": "history",
+  "title": "Silk Road kya tha?",
+  "key": "silk road"
+ },
+ {
+  "id": "his-016",
+  "category": "history",
+  "title": "Purane zamane mein log time kaise dekhte the?",
+  "key": "sundial ancient timekeeping"
+ },
+ {
+  "id": "his-017",
+  "category": "history",
+  "title": "Pahiye (wheel) ki khoj ne kya badla?",
+  "key": "invention of wheel"
+ },
+ {
+  "id": "his-018",
+  "category": "history",
+  "title": "Ashok Stambh ke sher kya kehte hain?",
+  "key": "ashoka lion capital emblem"
+ },
+ {
+  "id": "his-019",
+  "category": "history",
+  "title": "Cricket Bharat kaise pahuncha?",
+  "key": "cricket in india history"
+ },
+ {
+  "id": "his-020",
+  "category": "history",
+  "title": "1, 2, 3... humare number kahan se aaye?",
+  "key": "hindu arabic numerals"
+ },
+ {
+  "id": "his-021",
+  "category": "history",
+  "title": "Telephone ki khoj kaise hui?",
+  "key": "invention of telephone"
+ },
+ {
+  "id": "his-022",
+  "category": "history",
+  "title": "Bulb ki khoj ki asli kahani",
+  "key": "invention of light bulb"
+ },
+ {
+  "id": "his-023",
+  "category": "history",
+  "title": "Pehla hawai jahaz kaise uda?",
+  "key": "wright brothers first flight"
+ },
+ {
+  "id": "his-024",
+  "category": "history",
+  "title": "Mohenjo-daro ka Great Bath",
+  "key": "mohenjo daro great bath"
+ },
+ {
+  "id": "his-025",
+  "category": "history",
+  "title": "Ajanta ki gufaon ki paintings",
+  "key": "ajanta caves paintings"
+ },
+ {
+  "id": "his-026",
+  "category": "history",
+  "title": "Konark Sun Temple ke pahiye ghadi kaise hain?",
+  "key": "konark wheel sundial"
+ },
+ {
+  "id": "his-027",
+  "category": "history",
+  "title": "Great Wall of China kyun bani?",
+  "key": "great wall of china"
+ },
+ {
+  "id": "his-028",
+  "category": "history",
+  "title": "Pehla computer kaisa tha?",
+  "key": "first computer history"
+ },
+ {
+  "id": "his-029",
+  "category": "history",
+  "title": "Ghadi (clock) ki khoj kaise hui?",
+  "key": "invention of mechanical clock"
+ },
+ {
+  "id": "his-030",
+  "category": "history",
+  "title": "Postcard aur Indian Post ki kahani",
+  "key": "india post history"
+ },
+ {
+  "id": "tec-001",
+  "category": "technology",
+  "title": "Internet kaise kaam karta hai?",
+  "key": "internet working"
+ },
+ {
+  "id": "tec-002",
+  "category": "technology",
+  "title": "WiFi bina taar ke kaise chalta hai?",
+  "key": "wifi working"
+ },
+ {
+  "id": "tec-003",
+  "category": "technology",
+  "title": "GPS ko humari location kaise pata chalti hai?",
+  "key": "gps location"
+ },
+ {
+  "id": "tec-004",
+  "category": "technology",
+  "title": "Touch screen ungli kaise pehchanti hai?",
+  "key": "touch screen"
+ },
+ {
+  "id": "tec-005",
+  "category": "technology",
+  "title": "Phone camera photo kaise kheenchta hai?",
+  "key": "phone camera sensor"
+ },
+ {
+  "id": "tec-006",
+  "category": "technology",
+  "title": "AI (Artificial Intelligence) kya hai?",
+  "key": "artificial intelligence basics"
+ },
+ {
+  "id": "tec-007",
+  "category": "technology",
+  "title": "QR code kaise kaam karta hai?",
+  "key": "qr code"
+ },
+ {
+  "id": "tec-008",
+  "category": "technology",
+  "title": "Email ek second mein kaise pahunchta hai?",
+  "key": "email delivery"
+ },
+ {
+  "id": "tec-009",
+  "category": "technology",
+  "title": "Battery charge kaise hoti hai?",
+  "key": "battery charging"
+ },
+ {
+  "id": "tec-010",
+  "category": "technology",
+  "title": "Cloud storage kya hota hai?",
+  "key": "cloud storage"
+ },
+ {
+  "id": "tec-011",
+  "category": "technology",
+  "title": "Bluetooth kaise kaam karta hai?",
+  "key": "bluetooth"
+ },
+ {
+  "id": "tec-012",
+  "category": "technology",
+  "title": "Phone garam kyun ho jaata hai?",
+  "key": "phone heating"
+ },
+ {
+  "id": "tec-013",
+  "category": "technology",
+  "title": "5G kya hai aur 4G se kaise alag hai?",
+  "key": "5g network"
+ },
+ {
+  "id": "tec-014",
+  "category": "technology",
+  "title": "Microwave khaana kaise garam karta hai?",
+  "key": "microwave oven heating"
+ },
+ {
+  "id": "tec-015",
+  "category": "technology",
+  "title": "Solar panel bijli kaise banata hai?",
+  "key": "solar panel"
+ },
+ {
+  "id": "tec-016",
+  "category": "technology",
+  "title": "Electric car kaise chalti hai?",
+  "key": "electric car"
+ },
+ {
+  "id": "tec-017",
+  "category": "technology",
+  "title": "Computer sirf 0 aur 1 mein kaise sochta hai?",
+  "key": "binary computer"
+ },
+ {
+  "id": "tec-018",
+  "category": "technology",
+  "title": "OTP kaise kaam karta hai?",
+  "key": "otp one time password"
+ },
+ {
+  "id": "tec-019",
+  "category": "technology",
+  "title": "Barcode kaise kaam karta hai?",
+  "key": "barcode"
+ },
+ {
+  "id": "tec-020",
+  "category": "technology",
+  "title": "Google search itna fast kaise hai?",
+  "key": "search engine working"
+ },
+ {
+  "id": "tec-021",
+  "category": "technology",
+  "title": "Pixel kya hota hai?",
+  "key": "pixel screen"
+ },
+ {
+  "id": "tec-022",
+  "category": "technology",
+  "title": "Noise cancelling earphones kaise kaam karte hain?",
+  "key": "noise cancelling"
+ },
+ {
+  "id": "tec-023",
+  "category": "technology",
+  "title": "Fingerprint sensor kaise kaam karta hai?",
+  "key": "fingerprint sensor"
+ },
+ {
+  "id": "tec-024",
+  "category": "technology",
+  "title": "YouTube aapko videos kaise suggest karta hai?",
+  "key": "recommendation algorithm"
+ },
+ {
+  "id": "tec-025",
+  "category": "technology",
+  "title": "Chatbot AI jawab kaise likhta hai?",
+  "key": "large language model chatbot"
+ },
+ {
+  "id": "tec-026",
+  "category": "technology",
+  "title": "Computer virus kya hota hai?",
+  "key": "computer virus malware"
+ },
+ {
+  "id": "tec-027",
+  "category": "technology",
+  "title": "Smartwatch steps kaise ginti hai?",
+  "key": "step counter accelerometer"
+ },
+ {
+  "id": "tec-028",
+  "category": "technology",
+  "title": "LED bulb kaise roshni deta hai?",
+  "key": "led light"
+ },
+ {
+  "id": "tec-029",
+  "category": "technology",
+  "title": "Speaker awaaz kaise banata hai?",
+  "key": "speaker sound"
+ },
+ {
+  "id": "tec-030",
+  "category": "technology",
+  "title": "Password ko hackers se kaise bachaya jaata hai?",
+  "key": "password hashing security"
+ },
+ {
+  "id": "hum-001",
+  "category": "human_body",
+  "title": "Ubaasi (yawn) kyun aati hai?",
+  "key": "yawning"
+ },
+ {
+  "id": "hum-002",
+  "category": "human_body",
+  "title": "Hichki kyun aati hai?",
+  "key": "hiccups"
+ },
+ {
+  "id": "hum-003",
+  "category": "human_body",
+  "title": "Hum sote kyun hain?",
+  "key": "why we sleep"
+ },
+ {
+  "id": "hum-004",
+  "category": "human_body",
+  "title": "Sapne kyun aate hain?",
+  "key": "dreams"
+ },
+ {
+  "id": "hum-005",
+  "category": "human_body",
+  "title": "Dil (heart) khoon kaise pump karta hai?",
+  "key": "heart pumping"
+ },
+ {
+  "id": "hum-006",
+  "category": "human_body",
+  "title": "Khoon laal kyun hota hai?",
+  "key": "blood red color"
+ },
+ {
+  "id": "hum-007",
+  "category": "human_body",
+  "title": "Aankhein rang kaise dekhti hain?",
+  "key": "color vision"
+ },
+ {
+  "id": "hum-008",
+  "category": "human_body",
+  "title": "Kaan balance kaise sambhalte hain?",
+  "key": "ear balance"
+ },
+ {
+  "id": "hum-009",
+  "category": "human_body",
+  "title": "Paseena kyun aata hai?",
+  "key": "sweating"
+ },
+ {
+  "id": "hum-010",
+  "category": "human_body",
+  "title": "Rongte (goosebumps) kyun khade hote hain?",
+  "key": "goosebumps"
+ },
+ {
+  "id": "hum-011",
+  "category": "human_body",
+  "title": "Paani mein ungliyan sikud kyun jaati hain?",
+  "key": "wrinkly fingers water"
+ },
+ {
+  "id": "hum-012",
+  "category": "human_body",
+  "title": "Jeebh swaad kaise pehchanti hai?",
+  "key": "taste buds"
+ },
+ {
+  "id": "hum-013",
+  "category": "human_body",
+  "title": "Chheenk kyun aati hai?",
+  "key": "sneezing"
+ },
+ {
+  "id": "hum-014",
+  "category": "human_body",
+  "title": "Exercise se muscles kaise badhte hain?",
+  "key": "muscle growth"
+ },
+ {
+  "id": "hum-015",
+  "category": "human_body",
+  "title": "Toota haddi khud kaise judti hai?",
+  "key": "bone healing"
+ },
+ {
+  "id": "hum-016",
+  "category": "human_body",
+  "title": "Pet mein gudgud kyun hoti hai?",
+  "key": "stomach growling"
+ },
+ {
+  "id": "hum-017",
+  "category": "human_body",
+  "title": "Dimaag cheezein yaad kaise rakhta hai?",
+  "key": "memory brain"
+ },
+ {
+  "id": "hum-018",
+  "category": "human_body",
+  "title": "Ice cream se 'brain freeze' kyun hota hai?",
+  "key": "brain freeze"
+ },
+ {
+  "id": "hum-019",
+  "category": "human_body",
+  "title": "Hum saans kaise lete hain?",
+  "key": "breathing lungs"
+ },
+ {
+  "id": "hum-020",
+  "category": "human_body",
+  "title": "Humare shareer mein 206 haddiyan kyun?",
+  "key": "206 bones skeleton"
+ },
+ {
+  "id": "hum-021",
+  "category": "human_body",
+  "title": "Hum palak kyun jhapakte hain?",
+  "key": "blinking"
+ },
+ {
+  "id": "hum-022",
+  "category": "human_body",
+  "title": "Baal safed kyun hote hain?",
+  "key": "grey hair"
+ },
+ {
+  "id": "hum-023",
+  "category": "human_body",
+  "title": "Naakhun kaise badhte hain?",
+  "key": "nail growth"
+ },
+ {
+  "id": "hum-024",
+  "category": "human_body",
+  "title": "Har insaan ki fingerprint alag kyun hai?",
+  "key": "unique fingerprints"
+ },
+ {
+  "id": "hum-025",
+  "category": "human_body",
+  "title": "Shareer 37°C pe kaise tika rehta hai?",
+  "key": "body temperature regulation"
+ },
+ {
+  "id": "hum-026",
+  "category": "human_body",
+  "title": "Gudgudi (tickle) kyun hoti hai?",
+  "key": "tickling"
+ },
+ {
+  "id": "hum-027",
+  "category": "human_body",
+  "title": "Pyaas kyun lagti hai?",
+  "key": "thirst"
+ },
+ {
+  "id": "hum-028",
+  "category": "human_body",
+  "title": "Thand mein kaanpte kyun hain?",
+  "key": "shivering cold"
+ },
+ {
+  "id": "hum-029",
+  "category": "human_body",
+  "title": "Kidney khoon kaise saaf karti hai?",
+  "key": "kidney filtering"
+ },
+ {
+  "id": "hum-030",
+  "category": "human_body",
+  "title": "Aankh mein aansu kyun aate hain?",
+  "key": "tears purpose"
+ },
+ {
+  "id": "spa-001",
+  "category": "space",
+  "title": "Chaand ka shape kyun badalta hai?",
+  "key": "moon phases"
+ },
+ {
+  "id": "spa-002",
+  "category": "space",
+  "title": "Taare timtimaate kyun hain?",
+  "key": "stars twinkle"
+ },
+ {
+  "id": "spa-003",
+  "category": "space",
+  "title": "Grahan (eclipse) kaise lagta hai?",
+  "key": "eclipse"
+ },
+ {
+  "id": "spa-004",
+  "category": "space",
+  "title": "Grah (planets) gol kyun hote hain?",
+  "key": "planets round"
+ },
+ {
+  "id": "spa-005",
+  "category": "space",
+  "title": "Black hole kya hota hai?",
+  "key": "black hole"
+ },
+ {
+  "id": "spa-006",
+  "category": "space",
+  "title": "Suraj ki roshni humein 8 minute baad kyun milti hai?",
+  "key": "sunlight 8 minutes"
+ },
+ {
+  "id": "spa-007",
+  "category": "space",
+  "title": "Mangal (Mars) laal kyun hai?",
+  "key": "mars red"
+ },
+ {
+  "id": "spa-008",
+  "category": "space",
+  "title": "Rocket space tak kaise jaata hai?",
+  "key": "rocket launch"
+ },
+ {
+  "id": "spa-009",
+  "category": "space",
+  "title": "Chandrayaan-3 chaand pe kaise utra?",
+  "key": "chandrayaan 3 landing"
+ },
+ {
+  "id": "spa-010",
+  "category": "space",
+  "title": "Astronaut space mein tairte kyun hain?",
+  "key": "astronauts float microgravity"
+ },
+ {
+  "id": "spa-011",
+  "category": "space",
+  "title": "Tootta tara (shooting star) kya hota hai?",
+  "key": "shooting star meteor"
+ },
+ {
+  "id": "spa-012",
+  "category": "space",
+  "title": "Shani (Saturn) ke chhalle kis cheez ke bane hain?",
+  "key": "saturn rings"
+ },
+ {
+  "id": "spa-013",
+  "category": "space",
+  "title": "Shukra (Venus) pe ek din saal se lamba kyun?",
+  "key": "venus day longer than year"
+ },
+ {
+  "id": "spa-014",
+  "category": "space",
+  "title": "Chaand ka ek hi hissa kyun dikhta hai?",
+  "key": "moon same side tidal locking"
+ },
+ {
+  "id": "spa-015",
+  "category": "space",
+  "title": "Milky Way kya hai?",
+  "key": "milky way galaxy"
+ },
+ {
+  "id": "spa-016",
+  "category": "space",
+  "title": "Suraj itna garam kaise jalta hai?",
+  "key": "sun nuclear fusion"
+ },
+ {
+  "id": "spa-017",
+  "category": "space",
+  "title": "Light year kya hota hai?",
+  "key": "light year"
+ },
+ {
+  "id": "spa-018",
+  "category": "space",
+  "title": "Mausam (seasons) kyun badalte hain?",
+  "key": "seasons earth tilt"
+ },
+ {
+  "id": "spa-019",
+  "category": "space",
+  "title": "Samundar mein jwaar-bhata (tides) kyun aata hai?",
+  "key": "tides moon"
+ },
+ {
+  "id": "spa-020",
+  "category": "space",
+  "title": "International Space Station kya hai?",
+  "key": "international space station"
+ },
+ {
+  "id": "spa-021",
+  "category": "space",
+  "title": "Mangalyaan ki kahani",
+  "key": "mangalyaan mars orbiter mission"
+ },
+ {
+  "id": "spa-022",
+  "category": "space",
+  "title": "Comet (dhoomketu) ki poonch kyun hoti hai?",
+  "key": "comet tail"
+ },
+ {
+  "id": "spa-023",
+  "category": "space",
+  "title": "Pluto ab grah kyun nahi hai?",
+  "key": "pluto dwarf planet"
+ },
+ {
+  "id": "spa-024",
+  "category": "space",
+  "title": "Satellite gir kyun nahi jaata?",
+  "key": "satellite orbit"
+ },
+ {
+  "id": "spa-025",
+  "category": "space",
+  "title": "Jupiter ka Great Red Spot kya hai?",
+  "key": "jupiter great red spot"
+ },
+ {
+  "id": "spa-026",
+  "category": "space",
+  "title": "Aurora (northern lights) kaise banti hai?",
+  "key": "aurora northern lights"
+ },
+ {
+  "id": "spa-027",
+  "category": "space",
+  "title": "Aditya-L1 suraj ko kaise study karta hai?",
+  "key": "aditya l1"
+ },
+ {
+  "id": "spa-028",
+  "category": "space",
+  "title": "Space mein awaaz kyun nahi hoti?",
+  "key": "no sound in space"
+ },
+ {
+  "id": "spa-029",
+  "category": "space",
+  "title": "Asteroid aur comet mein kya farak hai?",
+  "key": "asteroid vs comet"
+ },
+ {
+  "id": "spa-030",
+  "category": "space",
+  "title": "Raat mein aasmaan kaala kyun hota hai?",
+  "key": "dark night sky"
+ },
+ {
+  "id": "nat-001",
+  "category": "nature",
+  "title": "Billi ghurghur (purr) kyun karti hai?",
+  "key": "cat purring"
+ },
+ {
+  "id": "nat-002",
+  "category": "nature",
+  "title": "Pakshi hazaaron km migrate kaise karte hain?",
+  "key": "bird migration"
+ },
+ {
+  "id": "nat-003",
+  "category": "nature",
+  "title": "Zebra pe dhaariyan kyun hoti hain?",
+  "key": "zebra stripes"
+ },
+ {
+  "id": "nat-004",
+  "category": "nature",
+  "title": "Machhli paani mein saans kaise leti hai?",
+  "key": "fish gills breathing"
+ },
+ {
+  "id": "nat-005",
+  "category": "nature",
+  "title": "Madhumakhi shahad kaise banati hai?",
+  "key": "bees make honey"
+ },
+ {
+  "id": "nat-006",
+  "category": "nature",
+  "title": "Girgit rang kaise badalta hai?",
+  "key": "chameleon color change"
+ },
+ {
+  "id": "nat-007",
+  "category": "nature",
+  "title": "Haathi ke kaan itne bade kyun?",
+  "key": "elephant ears cooling"
+ },
+ {
+  "id": "nat-008",
+  "category": "nature",
+  "title": "Paudhe paani upar tak kaise kheenchte hain?",
+  "key": "plants transport water"
+ },
+ {
+  "id": "nat-009",
+  "category": "nature",
+  "title": "Ullu raat mein kaise dekhta hai?",
+  "key": "owl night vision"
+ },
+ {
+  "id": "nat-010",
+  "category": "nature",
+  "title": "Makdi ka jaala itna mazboot kyun?",
+  "key": "spider silk strength"
+ },
+ {
+  "id": "nat-011",
+  "category": "nature",
+  "title": "Jugnu kaise chamakta hai?",
+  "key": "firefly glow"
+ },
+ {
+  "id": "nat-012",
+  "category": "nature",
+  "title": "Bhookamp (earthquake) kyun aata hai?",
+  "key": "earthquake"
+ },
+ {
+  "id": "nat-013",
+  "category": "nature",
+  "title": "Jwalamukhi (volcano) kaise phatta hai?",
+  "key": "volcano eruption"
+ },
+ {
+  "id": "nat-014",
+  "category": "nature",
+  "title": "Bharat mein monsoon kaise aata hai?",
+  "key": "monsoon india"
+ },
+ {
+  "id": "nat-015",
+  "category": "nature",
+  "title": "Nadiyan kaise banti hain?",
+  "key": "river formation"
+ },
+ {
+  "id": "nat-016",
+  "category": "nature",
+  "title": "Oont ke kubad mein kya hota hai?",
+  "key": "camel hump"
+ },
+ {
+  "id": "nat-017",
+  "category": "nature",
+  "title": "Penguin barf mein garam kaise rehte hain?",
+  "key": "penguins stay warm"
+ },
+ {
+  "id": "nat-018",
+  "category": "nature",
+  "title": "Saanp kenchuli kyun chhodta hai?",
+  "key": "snake shedding skin"
+ },
+ {
+  "id": "nat-019",
+  "category": "nature",
+  "title": "Beej se paudha kaise ugta hai?",
+  "key": "seed germination"
+ },
+ {
+  "id": "nat-020",
+  "category": "nature",
+  "title": "Kutte itna achha soongh kaise lete hain?",
+  "key": "dog sense of smell"
+ },
+ {
+  "id": "nat-021",
+  "category": "nature",
+  "title": "Cheentiyan raasta kaise dhoondhti hain?",
+  "key": "ants pheromone trails"
+ },
+ {
+  "id": "nat-022",
+  "category": "nature",
+  "title": "Ped ke tane mein chhalle (rings) kyun hote hain?",
+  "key": "tree rings age"
+ },
+ {
+  "id": "nat-023",
+  "category": "nature",
+  "title": "Coral reef kya hota hai?",
+  "key": "coral reef"
+ },
+ {
+  "id": "nat-024",
+  "category": "nature",
+  "title": "Patte peele hokar kyun girte hain?",
+  "key": "leaves fall autumn"
+ },
+ {
+  "id": "nat-025",
+  "category": "nature",
+  "title": "Tsunami kaise banti hai?",
+  "key": "tsunami"
+ },
+ {
+  "id": "nat-026",
+  "category": "nature",
+  "title": "Mor ke pankh itne chamakdar kyun?",
+  "key": "peacock feather colors"
+ },
+ {
+  "id": "nat-027",
+  "category": "nature",
+  "title": "Octopus ke 3 dil kyun hote hain?",
+  "key": "octopus three hearts"
+ },
+ {
+  "id": "nat-028",
+  "category": "nature",
+  "title": "Registaan (desert) kaise bante hain?",
+  "key": "desert formation"
+ },
+ {
+  "id": "nat-029",
+  "category": "nature",
+  "title": "Chamgadad andhere mein kaise dekhta hai?",
+  "key": "bats echolocation"
+ },
+ {
+  "id": "nat-030",
+  "category": "nature",
+  "title": "Kamal ka patta geela kyun nahi hota?",
+  "key": "lotus effect water repellent"
+ },
+ {
+  "id": "eve-001",
+  "category": "everyday",
+  "title": "Pencil mein 'lead' nahi, phir kya hai?",
+  "key": "pencil graphite"
+ },
+ {
+  "id": "eve-002",
+  "category": "everyday",
+  "title": "Kaanch (glass) kaise banta hai?",
+  "key": "glass making"
+ },
+ {
+  "id": "eve-003",
+  "category": "everyday",
+  "title": "Kaagaz kaise banta hai?",
+  "key": "paper making process"
+ },
+ {
+  "id": "eve-004",
+  "category": "everyday",
+  "title": "Chocolate kaise banti hai?",
+  "key": "chocolate making"
+ },
+ {
+  "id": "eve-005",
+  "category": "everyday",
+  "title": "Duniya mein alag-alag time zone kyun hain?",
+  "key": "time zones"
+ },
+ {
+  "id": "eve-006",
+  "category": "everyday",
+  "title": "Traffic light kaise kaam karti hai?",
+  "key": "traffic lights"
+ },
+ {
+  "id": "eve-007",
+  "category": "everyday",
+  "title": "Lift (elevator) kaise kaam karti hai?",
+  "key": "elevator working"
+ },
+ {
+  "id": "eve-008",
+  "category": "everyday",
+  "title": "AC kamre ko thanda kaise karta hai?",
+  "key": "air conditioner"
+ },
+ {
+  "id": "eve-009",
+  "category": "everyday",
+  "title": "Washing machine kapde kaise sukhati hai?",
+  "key": "washing machine spin"
+ },
+ {
+  "id": "eve-010",
+  "category": "everyday",
+  "title": "Cement sukh kar patthar kaise banta hai?",
+  "key": "cement setting"
+ },
+ {
+  "id": "eve-011",
+  "category": "everyday",
+  "title": "Ice cream kaise banti hai?",
+  "key": "ice cream making"
+ },
+ {
+  "id": "eve-012",
+  "category": "everyday",
+  "title": "Doodh se dahi kaise banta hai?",
+  "key": "milk to curd"
+ },
+ {
+  "id": "eve-013",
+  "category": "everyday",
+  "title": "Bread mein chhed (holes) kyun hote hain?",
+  "key": "bread holes yeast"
+ },
+ {
+  "id": "eve-014",
+  "category": "everyday",
+  "title": "Maachis kaise jalti hai?",
+  "key": "matchstick lighting"
+ },
+ {
+  "id": "eve-015",
+  "category": "everyday",
+  "title": "Zip (zipper) kaise kaam karti hai?",
+  "key": "zipper"
+ },
+ {
+  "id": "eve-016",
+  "category": "everyday",
+  "title": "Chai patti kaise banti hai?",
+  "key": "tea leaves processing"
+ },
+ {
+  "id": "eve-017",
+  "category": "everyday",
+  "title": "Samundar se namak kaise banta hai?",
+  "key": "salt from sea water"
+ },
+ {
+  "id": "eve-018",
+  "category": "everyday",
+  "title": "Ganne se cheeni kaise banti hai?",
+  "key": "sugar from sugarcane"
+ },
+ {
+  "id": "eve-019",
+  "category": "everyday",
+  "title": "Tyre kaale kyun hote hain?",
+  "key": "tyres black carbon"
+ },
+ {
+  "id": "eve-020",
+  "category": "everyday",
+  "title": "Railway track pe patthar kyun hote hain?",
+  "key": "railway track ballast stones"
+ },
+ {
+  "id": "eve-021",
+  "category": "everyday",
+  "title": "Hawai jahaz ke peeche safed lakeer kyun banti hai?",
+  "key": "airplane contrails"
+ },
+ {
+  "id": "eve-022",
+  "category": "everyday",
+  "title": "Escalator kaise chalta hai?",
+  "key": "escalator"
+ },
+ {
+  "id": "eve-023",
+  "category": "everyday",
+  "title": "Taala aur chaabi kaise kaam karte hain?",
+  "key": "lock and key"
+ },
+ {
+  "id": "eve-024",
+  "category": "everyday",
+  "title": "Dam se bijli kaise banti hai?",
+  "key": "hydroelectric dam"
+ },
+ {
+  "id": "eve-025",
+  "category": "everyday",
+  "title": "RO purifier paani kaise saaf karta hai?",
+  "key": "ro water purifier"
+ },
+ {
+  "id": "eve-026",
+  "category": "everyday",
+  "title": "Fire extinguisher aag kaise bujhata hai?",
+  "key": "fire extinguisher"
+ },
+ {
+  "id": "eve-027",
+  "category": "everyday",
+  "title": "Plastic kaise banta hai?",
+  "key": "plastic making"
+ },
+ {
+  "id": "eve-028",
+  "category": "everyday",
+  "title": "Mobile ka network tower kaise kaam karta hai?",
+  "key": "mobile tower"
+ },
+ {
+  "id": "eve-029",
+  "category": "everyday",
+  "title": "Petrol gaadi kaise chalata hai?",
+  "key": "petrol engine"
+ },
+ {
+  "id": "eve-030",
+  "category": "everyday",
+  "title": "Chhata (umbrella) paani kyun nahi aane deta?",
+  "key": "waterproof umbrella fabric"
+ },
+ {
+  "id": "lif-001",
+  "category": "life_skills",
+  "title": "Pomodoro technique se padhai kaise karein?",
+  "key": "pomodoro technique"
+ },
+ {
+  "id": "lif-002",
+  "category": "life_skills",
+  "title": "Cheezein lambe time tak yaad kaise rakhein?",
+  "key": "spaced repetition memory"
+ },
+ {
+  "id": "lif-003",
+  "category": "life_skills",
+  "title": "2-minute rule se aalas kaise bhagayein?",
+  "key": "two minute rule"
+ },
+ {
+  "id": "lif-004",
+  "category": "life_skills",
+  "title": "Roz 1% better banne ka jaadu",
+  "key": "one percent better habits"
+ },
+ {
+  "id": "lif-005",
+  "category": "life_skills",
+  "title": "Fake news kaise pehchanein?",
+  "key": "spotting fake news"
+ },
+ {
+  "id": "lif-006",
+  "category": "life_skills",
+  "title": "Strong password kaise banayein?",
+  "key": "strong password"
+ },
+ {
+  "id": "lif-007",
+  "category": "life_skills",
+  "title": "Logon ke saamne confidently kaise bolein?",
+  "key": "public speaking"
+ },
+ {
+  "id": "lif-008",
+  "category": "life_skills",
+  "title": "Eisenhower matrix: kaam priority kaise karein?",
+  "key": "eisenhower matrix"
+ },
+ {
+  "id": "lif-009",
+  "category": "life_skills",
+  "title": "Achhi neend padhai mein kaise madad karti hai?",
+  "key": "sleep and learning"
+ },
+ {
+  "id": "lif-010",
+  "category": "life_skills",
+  "title": "Tez padhna (speed reading) kaise seekhein?",
+  "key": "speed reading"
+ },
+ {
+  "id": "lif-011",
+  "category": "life_skills",
+  "title": "Achha listener kaise banein?",
+  "key": "active listening"
+ },
+ {
+  "id": "lif-012",
+  "category": "life_skills",
+  "title": "Politely 'na' kaise kahein?",
+  "key": "saying no politely"
+ },
+ {
+  "id": "lif-013",
+  "category": "life_skills",
+  "title": "Achha email kaise likhein?",
+  "key": "writing good email"
+ },
+ {
+  "id": "lif-014",
+  "category": "life_skills",
+  "title": "SMART goals kya hote hain?",
+  "key": "smart goals"
+ },
+ {
+  "id": "lif-015",
+  "category": "life_skills",
+  "title": "Kaam taalna (procrastination) kaise rokein?",
+  "key": "procrastination"
+ },
+ {
+  "id": "lif-016",
+  "category": "life_skills",
+  "title": "Notes banane ka Cornell method",
+  "key": "cornell note taking"
+ },
+ {
+  "id": "lif-017",
+  "category": "life_skills",
+  "title": "Feynman technique: kuch bhi samajhne ka tareeka",
+  "key": "feynman technique"
+ },
+ {
+  "id": "lif-018",
+  "category": "life_skills",
+  "title": "OTP fraud aur online scam se kaise bachein?",
+  "key": "online scam otp fraud"
+ },
+ {
+  "id": "lif-019",
+  "category": "life_skills",
+  "title": "Digital detox kya hai?",
+  "key": "digital detox"
+ },
+ {
+  "id": "lif-020",
+  "category": "life_skills",
+  "title": "Mushkil decision kaise lein?",
+  "key": "decision making"
+ },
+ {
+  "id": "lif-021",
+  "category": "life_skills",
+  "title": "Nayi bhasha jaldi kaise seekhein?",
+  "key": "learning new language"
+ },
+ {
+  "id": "lif-022",
+  "category": "life_skills",
+  "title": "Focus kaise badhayein?",
+  "key": "improving focus"
+ },
+ {
+  "id": "lif-023",
+  "category": "life_skills",
+  "title": "Gussa kaise control karein?",
+  "key": "anger management"
+ },
+ {
+  "id": "lif-024",
+  "category": "life_skills",
+  "title": "Kisi ko feedback kaise dein?",
+  "key": "giving feedback"
+ },
+ {
+  "id": "lif-025",
+  "category": "life_skills",
+  "title": "Achha resume kaise banayein?",
+  "key": "writing resume"
+ },
+ {
+  "id": "lif-026",
+  "category": "life_skills",
+  "title": "Nutrition label kaise padhein?",
+  "key": "reading nutrition label"
+ },
+ {
+  "id": "lif-027",
+  "category": "life_skills",
+  "title": "Time ki value: compound effect of habits",
+  "key": "compound effect habits"
+ },
+ {
+  "id": "lif-028",
+  "category": "life_skills",
+  "title": "Galti se seekhne ka tareeka",
+  "key": "learning from mistakes"
+ },
+ {
+  "id": "lif-029",
+  "category": "life_skills",
+  "title": "Interview mein kya bolein?",
+  "key": "job interview tips"
+ },
+ {
+  "id": "lif-030",
+  "category": "life_skills",
+  "title": "Paisa udhaar maangne aur dene ka sahi tareeka",
+  "key": "lending money friends"
+ },
+ {
+  "id": "ind-001",
+  "category": "india",
+  "title": "Pure Bharat mein ek hi time zone kyun hai?",
+  "key": "india single time zone ist"
+ },
+ {
+  "id": "ind-002",
+  "category": "india",
+  "title": "Tirange ke rang kya kehte hain?",
+  "key": "indian flag colors meaning"
+ },
+ {
+  "id": "ind-003",
+  "category": "india",
+  "title": "PIN code ke 6 number kya batate hain?",
+  "key": "pin code digits meaning"
+ },
+ {
+  "id": "ind-004",
+  "category": "india",
+  "title": "Bharat mein gaadi left side kyun chalti hai?",
+  "key": "driving on left india"
+ },
+ {
+  "id": "ind-005",
+  "category": "india",
+  "title": "Gaadi ki number plate pe MH, DL kya batate hain?",
+  "key": "vehicle number plate codes"
+ },
+ {
+  "id": "ind-006",
+  "category": "india",
+  "title": "Mawsynram duniya ki sabse geeli jagah kyun hai?",
+  "key": "mawsynram wettest place"
+ },
+ {
+  "id": "ind-007",
+  "category": "india",
+  "title": "Rajasthan mein registaan kyun hai?",
+  "key": "thar desert rajasthan"
+ },
+ {
+  "id": "ind-008",
+  "category": "india",
+  "title": "Himalaya abhi bhi kyun badh raha hai?",
+  "key": "himalayas still rising"
+ },
+ {
+  "id": "ind-009",
+  "category": "india",
+  "title": "Vivek Express: Bharat ki sabse lambi train",
+  "key": "vivek express longest train route"
+ },
+ {
+  "id": "ind-010",
+  "category": "india",
+  "title": "Aam humara rashtriya phal kyun hai?",
+  "key": "mango national fruit"
+ },
+ {
+  "id": "ind-011",
+  "category": "india",
+  "title": "Bharat ke note pe kitni bhashayein likhi hoti hain?",
+  "key": "languages on currency note"
+ },
+ {
+  "id": "ind-012",
+  "category": "india",
+  "title": "Lonar jheel ulka (meteor) se kaise bani?",
+  "key": "lonar lake meteor crater"
+ },
+ {
+  "id": "ind-013",
+  "category": "india",
+  "title": "Meghalaya ke living root bridges",
+  "key": "living root bridges meghalaya"
+ },
+ {
+  "id": "ind-014",
+  "category": "india",
+  "title": "Amul ki kahani: doodh se duniya tak",
+  "key": "amul cooperative story"
+ },
+ {
+  "id": "ind-015",
+  "category": "india",
+  "title": "Mumbai ke dabbawalas kaise galti nahi karte?",
+  "key": "mumbai dabbawalas"
+ },
+ {
+  "id": "ind-016",
+  "category": "india",
+  "title": "Sundarbans ke tiger tairte kyun hain?",
+  "key": "sundarbans swimming tigers"
+ },
+ {
+  "id": "ind-017",
+  "category": "india",
+  "title": "Chenab bridge: duniya ka sabse ooncha rail pul",
+  "key": "chenab rail bridge"
+ },
+ {
+  "id": "ind-018",
+  "category": "india",
+  "title": "Ladakh thanda registaan kyun hai?",
+  "key": "ladakh cold desert"
+ },
+ {
+  "id": "ind-019",
+  "category": "india",
+  "title": "Statue of Unity kitni oonchi hai?",
+  "key": "statue of unity height"
+ },
+ {
+  "id": "ind-020",
+  "category": "india",
+  "title": "IST Mirzapur se kyun tay hota hai?",
+  "key": "ist 82.5 meridian mirzapur"
+ },
+ {
+  "id": "ind-021",
+  "category": "india",
+  "title": "Dal Lake ka tairta post office",
+  "key": "floating post office dal lake"
+ },
+ {
+  "id": "ind-022",
+  "category": "india",
+  "title": "Majuli: duniya ka sabse bada nadi dweep",
+  "key": "majuli river island"
+ },
+ {
+  "id": "ind-023",
+  "category": "india",
+  "title": "Ladakh ki Magnetic Hill ka raaz",
+  "key": "magnetic hill ladakh illusion"
+ },
+ {
+  "id": "ind-024",
+  "category": "india",
+  "title": "Konkan Railway ki surangon ki kahani",
+  "key": "konkan railway tunnels"
+ },
+ {
+  "id": "ind-025",
+  "category": "india",
+  "title": "Bharat ka pehla satellite Aryabhata",
+  "key": "aryabhata satellite"
+ },
+ {
+  "id": "ind-026",
+  "category": "india",
+  "title": "Chilika jheel aur Irrawaddy dolphins",
+  "key": "chilika lake dolphins"
+ },
+ {
+  "id": "ind-027",
+  "category": "india",
+  "title": "Kolkata ke tram ki kahani",
+  "key": "kolkata tram history"
+ },
+ {
+  "id": "ind-028",
+  "category": "india",
+  "title": "Bharat mein 6 ritu (seasons) kaun si hain?",
+  "key": "six seasons india ritu"
+ },
+ {
+  "id": "ind-029",
+  "category": "india",
+  "title": "Gir ke sher sirf Gujarat mein kyun?",
+  "key": "asiatic lions gir"
+ },
+ {
+  "id": "ind-030",
+  "category": "india",
+  "title": "Indian Railways train number kaise tay hote hain?",
+  "key": "indian railways train numbers"
+ }
+]
