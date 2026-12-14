@@ -26,9 +26,10 @@ def main():
     if mark: mark_used(t)
     if a.telegram:
         from .telegram import send_message
-        send_message(f"📚 Aaj Ka Sabak - topic test\n\n{t['title']}\nCategory: {t['category']}\n"
-                     f"{"Saved to ledger (will not repeat)." if mark else "Test only - not saved."}\n"
-                     f"Topics left in bank: {left}  |  Used so far: {len(load_used())}")
+        status = "Saved to ledger (will not repeat)." if mark else "Test only - not saved."
+        msg = ("Aaj Ka Sabak - topic test\n\n" + t["title"] + "\nCategory: " + t["category"] + "\n" + status +
+               "\nTopics left in bank: " + str(left) + "  |  Used so far: " + str(len(load_used())))
+        send_message(msg)
 
 if __name__ == "__main__":
     main()
