@@ -38,27 +38,35 @@ CONCEPT: {key}
 FACTS (use ONLY these facts; do not add numbers, dates or claims that are not here):
 \"\"\"{facts}\"\"\"
 
-Write 5 or 6 scenes:
+First decide the 3 key points a viewer must learn (the core "aha" of the topic must be one of them).
+Then write 5 or 6 scenes:
 1. Hook: a curious question or surprising fact that makes people stop scrolling.
-2-4 (or 2-5). Explain step by step, one simple idea per scene, everyday examples from Indian life.
-Last. "Yaad rakho" takeaway: one memorable line.
+2-4 (or 2-5). Teach the key points in order, one simple idea per scene, with everyday Indian examples.
+Last. The "Yaad rakho" line: one memorable sentence. It must be different from the hook.
+
+Language rules (very important):
+- Talk like a friend, in simple spoken Hinglish. Prefer everyday words: "mud jaati hai" not "refract hoti hai",
+  "takraake wapas aati hai" not "reflect hoti hai". If a science word is needed, say it once WITH its simple meaning.
+- Write Hindi words in common Roman spelling: "mein", "peeche", "saamne", "kyun".
 
 Rules for every scene:
-- "line": what the voice says, Hinglish in Roman script, 8-18 words, short and natural.
+- "line": what the voice says, 8-18 words, short and natural.
 - "line_tts": the SAME sentence written in Devanagari (English words written as they sound, e.g. "मेटल", "सिस्टम").
-- "on_screen": 1-4 punchy words shown big on screen (Roman script).
+- "on_screen": 1-3 words in CAPITALS, simple Hinglish or very common English (e.g. "7 RANG", "SURAJ PEECHE").
 - "visual": what to show:
     "type": "stock" if a real video clip would show it well, else "animation"
     "search": 2-5 English words to search a stock video site (always fill this)
-    "animation": one of {anims} (always fill this, used as backup)
+    "animation": the ONE template from this list whose description best matches what this scene shows
+      (it is the backup if no clip is found): {anim_desc}
     "props": 1-4 short English nouns to draw (e.g. ["raindrop", "sun"])
 No politics, religion, medical advice, or anything unsafe. Keep facts correct.
 
 Return JSON:
-{{"title": "<short catchy Hinglish title>",
+{{"key_points": ["...", "...", "..."],
+  "title": "<short catchy Hinglish title>",
   "scenes": [{{"line": "...", "line_tts": "...", "on_screen": "...",
               "visual": {{"type": "stock|animation", "search": "...", "animation": "...", "props": ["..."]}}}}],
-  "takeaway": "<the Yaad rakho line, Hinglish>",
+  "takeaway": "<copy of the last scene's line>",
   "telegram_caption": "<2-3 line Hinglish caption for the post>",
   "hashtags": ["#..."]}}
 {feedback}"""
@@ -88,13 +96,20 @@ def validate(s):
         n = len(line.split()); total += n
         if not 5 <= n <= 22: p.append(f"scene {i} line has {n} words (want 8-18)")
         if not DEVANAGARI.search(tts or ""): p.append(f"scene {i} line_tts is not in Devanagari")
-        if not ons or len(ons.split()) > 5: p.append(f"scene {i} on_screen must be 1-4 words")
+        if not ons or len(ons.split()) > 4: p.append(f"scene {i} on_screen must be 1-3 words")
         if vis.get("type") not in ("stock", "animation"): p.append(f"scene {i} visual.type must be stock or animation")
         if not vis.get("search"): p.append(f"scene {i} visual.search missing")
         if vis.get("animation") not in ANIMATIONS: p.append(f"scene {i} visual.animation must be one of the list")
     if sc and not 50 <= total <= 110: p.append(f"total {total} words (want about 60-100 for 35-45 s)")
     if not s.get("title"): p.append("title missing")
     if not s.get("takeaway"): p.append("takeaway missing")
+    if len(sc) >= 2 and isinstance(sc[0], dict) and isinstance(sc[-1], dict):
+        from difflib import SequenceMatcher
+        if SequenceMatcher(None, sc[0].get("line", "").lower(), sc[-1].get("line", "").lower()).ratio() > 0.75:
+            p.append("the Yaad rakho line repeats the hook - make it different")
+    jargon = [w for w in ("refract", "reflect", "disperse", "dispersion", "phenomenon", "molecule", "particle")
+              if any(w in (x.get("line", "") if isinstance(x, dict) else "").lower() for x in sc)]
+    if len(jargon) > 1: p.append(f"too many technical words ({', '.join(jargon)}) - use simple Hinglish")
     blob = json.dumps(s, ensure_ascii=False).lower()
     for b in BANNED:
         if re.search(r"\b" + re.escape(b) + r"\b", blob): p.append(f"contains off-limits word '{b}'")
@@ -114,7 +129,8 @@ def write_script(topic, tries=4):
     for attempt in range(1, tries + 1):
         try:
             s, model = generate_json(SCRIPT_PROMPT.format(title=topic["title"], key=topic["key"], facts=facts,
-                                                          anims=list(ANIMATIONS), feedback=feedback))
+                                                          anim_desc="; ".join(f"{k} = {v}" for k, v in ANIMATIONS.items()),
+                                                          feedback=feedback))
             if isinstance(s, list): s = s[0]
             probs = validate(s)
             if not probs:
@@ -135,5 +151,6 @@ def script_as_text(s):
     for i, x in enumerate(s["scenes"], 1):
         v = x["visual"]
         out.append(f"{i}. {x['line']}\n   🖼 [{x['on_screen']}] {v['type']}: '{v['search']}' / {v['animation']}")
-    out += ["", f"💡 {s['takeaway']}", "", s.get("telegram_caption", ""), " ".join(s.get("hashtags", []))]
+    out += ["", "🎯 Key points: " + " | ".join(s.get("key_points", [])), "", s.get("telegram_caption", ""),
+            " ".join(s.get("hashtags", []))]
     return "\n".join(out)
