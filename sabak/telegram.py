@@ -14,3 +14,9 @@ def send_video(path, caption=""):
         r = requests.post(_api("sendVideo"), data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "caption": caption,
                                                     "supports_streaming": "true"}, files={"video": f}, timeout=300)
     r.raise_for_status()
+
+def send_audio(path, caption=""):
+    with open(path, "rb") as f:
+        r = requests.post(_api("sendAudio"), data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "caption": caption},
+                          files={"audio": f}, timeout=120)
+    r.raise_for_status()
