@@ -1,0 +1,37 @@
+name: Step 4 - voice test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libssl-dev ca-certificates
+          sudo apt-get install -y -qq libasound2t64 || sudo apt-get install -y -qq libasound2
+          pip install requests numpy azure-cognitiveservices-speech
+      - name: Write today's script
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m sabak.make_script
+      - name: Make voice samples + full voiceover and send to Telegram
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m sabak.voice_test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice
+          path: |
+            voice/
+            today_script.json
